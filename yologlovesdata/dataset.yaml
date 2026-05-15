@@ -1,0 +1,7 @@
+train: /content/yoloShoseData/train
+val: /content/yoloShoseData/valid
+test: /content/yoloShoseData/test
+
+names:
+    0: badshoe
+    1: shoe
